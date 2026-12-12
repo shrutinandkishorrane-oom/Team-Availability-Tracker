@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Manage and view your team's availability."
+  >
+
+  <title>Team Availability | Teamspace</title>
+
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+
+      <a class="brand" href="/" aria-label="Teamspace home">
+        <span class="brand-mark">T</span>
+        <span>teamspace</span>
+      </a>
+
+      <span class="workspace-label">
+        TEAM WORKSPACE
+      </span>
+
+    </div>
+  </header>
+
+
+  <main class="container">
+
+    <section class="welcome">
+
+      <div>
+        <p class="eyebrow">TEAM MANAGEMENT</p>
+
+        <h1>Team availability</h1>
+
+        <p class="subtitle">
+          Know who's available and keep your team in sync.
+        </p>
+      </div>
+
+      <div class="live-indicator">
+        <span class="live-dot"></span>
+        Live team status
+      </div>
+
+    </section>
+
+
+    <section
+      class="summary-card"
+      aria-label="Team availability summary"
+    >
+
+      <div class="summary-info">
+
+        <span class="summary-label">
+          AVAILABLE MEMBERS
+        </span>
+
+        <div class="summary-number">
+          <strong id="available-count">0</strong>
+
+          <span class="summary-total">
+            / <span id="total-count">0</span>
+          </span>
+        </div>
+
+        <p>
+          Team members currently ready to work
+        </p>
+
+      </div>
+
+      <div class="summary-symbol" aria-hidden="true">
+        ✓
+      </div>
+
+    </section>
+
+
+    <section class="team-section">
+
+      <div class="section-heading">
+
+        <div>
+          <h2>Your team</h2>
+
+          <p>
+            Manage each member's availability.
+          </p>
+        </div>
+
+        <span class="member-label">
+          TEAM MEMBERS
+        </span>
+
+      </div>
+
+
+      <p
+        id="message"
+        class="message"
+        role="status"
+        aria-live="polite"
+      ></p>
+
+
+      <section
+        id="members"
+        class="grid"
+        aria-label="Team members"
+        aria-live="polite"
+      ></section>
+
+    </section>
+
+
+    <footer class="footer">
+      <span>Teamspace · Availability dashboard</span>
+      <span>Powered by Flask and SQLite</span>
+    </footer>
+
+  </main>
+
+
+  <script src="/static/app.js"></script>
+
+</body>
+</html>
